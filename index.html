@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Software, Design & Brand Studio — Dhaval Dabhoya</title>
+  <meta name="description" content="End-to-end digital work: mobile apps, web and e-commerce, ERP and business software, UI/UX design, logos and brand identity. See the client projects." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Software, Design & Brand Studio — Dhaval Dabhoya" />
+  <meta property="og:description" content="From idea to product to brand: software, UI/UX and brand identity case studies." />
+  <meta property="og:image" content="assets/jewel-order-system/public-catalogue.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#work" class="skip-link">Skip to projects</a>
+
+  <main class="list-wrap">
+    <header class="intro" aria-labelledby="pageTitle">
+      <p class="eyebrow">Capabilities &amp; work</p>
+      <h1 id="pageTitle">Software, design and brand. End to end.</h1>
+      <p class="intro-lead">We build the product, design the interface and create the brand behind it. From the first idea to a live app, business system or identity, one team carries the work through.</p>
+      <ul class="pillars" aria-label="What we do">
+        <li><strong>Build</strong> Digital products and business systems</li>
+        <li><strong>Design</strong> Intuitive experiences and strong brands</li>
+        <li><strong>Deliver</strong> Practical, scalable technology solutions</li>
+      </ul>
+      <p style="margin-top:22px"><a class="back-link" href="services.html">See all 17 services →</a></p>
+    </header>
+
+    <section class="services" aria-labelledby="servicesTitle">
+      <h2 id="servicesTitle" class="block-title">What we offer</h2>
+      <div id="serviceGrid" class="service-grid"></div>
+    </section>
+
+    <section class="process" aria-labelledby="processTitle">
+      <h2 id="processTitle" class="block-title">How we work</h2>
+      <ol id="processList" class="process-list"></ol>
+    </section>
+
+    <section id="work" aria-labelledby="workTitle">
+      <h2 id="workTitle" class="block-title">Selected projects</h2>
+      <p id="workLead" class="work-lead"></p>
+
+      <div class="toolbar">
+        <div class="filter-stack">
+          <div class="filter-row" id="serviceFilters" role="group" aria-label="Filter projects by service"></div>
+          <div class="filter-row is-quiet" id="categoryFilters" role="group" aria-label="Filter projects by category"></div>
+        </div>
+        <div class="search-wrap">
+          <input type="search" id="searchInput" class="search-input" placeholder="Search projects..." aria-label="Search projects" />
+        </div>
+      </div>
+
+      <p id="resultsNote" class="results-note" aria-live="polite"></p>
+      <div id="workGrid" class="work-grid"></div>
+    </section>
+  </main>
+
+  <script src="projects.js"></script>
+  <script src="services.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

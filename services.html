@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>All Services — Software Development & Digital Design</title>
+  <meta name="description" content="17 services across mobile apps, web and e-commerce, business software, financial and desktop software, UI/UX, logo, brand identity and graphic design." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="detail-wrap">
+    <a class="back-link" href="index.html">← All work</a>
+    <header class="intro" style="margin-top:28px">
+      <p class="eyebrow">Services</p>
+      <h1>Software Development &amp; Digital Design</h1>
+      <p class="intro-lead">End-to-end digital solutions for startups, growing businesses and enterprises. Build, design and deliver, with the technology chosen to fit the project.</p>
+    </header>
+    <div id="catalogue"></div>
+    <section class="process" aria-labelledby="processTitle">
+      <h2 id="processTitle" class="block-title">How we work</h2>
+      <ol id="processList" class="process-list"></ol>
+    </section>
+    <section class="cta-block">
+      <h2 class="block-title">Let's build something useful.</h2>
+      <p class="intro-lead" style="margin-top:0">See how these services came together in real client work.</p>
+      <a class="back-link" href="index.html#work">View projects →</a>
+    </section>
+  </main>
+  <script src="projects.js"></script>
+  <script src="services.js"></script>
+  <script>
+    (function () {
+      const S = window.PORTFOLIO_SERVICES, esc = (s) => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+      document.getElementById('catalogue').innerHTML = S.catalogue.map((sec) => `
+        <section class="cat-section" aria-labelledby="cat-${sec.number}">
+          <h2 id="cat-${sec.number}" class="block-title"><span class="service-num">${sec.number}</span> ${esc(sec.title)}</h2>
+          <div class="cat-grid">${sec.services.map((s) => `
+            <article class="cat-card">
+              <span class="service-num">${s.n}</span>
+              <h3>${esc(s.title)}</h3>
+              <p>${esc(s.text)}</p>
+              ${s.tech ? `<p class="cat-tech">${esc(s.tech)}</p>` : ''}
+            </article>`).join('')}
+          </div>
+          ${sec.note ? `<p class="brand-note">${esc(sec.note)}</p>` : ''}
+        </section>`).join('');
+      document.getElementById('processList').innerHTML = S.process.map((s, i) => `<li class="process-step"><span class="process-num">${String(i+1).padStart(2,'0')}</span><strong>${esc(s.title)}</strong><span>${esc(s.text)}</span></li>`).join('');
+    })();
+  </script>
+</body>
+</html>
